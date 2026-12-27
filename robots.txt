@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jmaeso-06.github.io/sitemap.xml
